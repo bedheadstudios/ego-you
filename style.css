@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background: #fdfdfd;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 3rem;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.about-card,
+.feature-card,
+.character-card,
+footer {
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 1rem;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.about-card {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+h1 {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.feature-card {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.feature-card h2 {
+    text-align: center;
+    padding: 1rem;
+}
+
+.feature-card ul {
+    margin: 0 auto;
+    padding-left: 1rem;
+}
+
+.character-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.character-card img {
+    max-width: 150px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.character-info {
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    flex: 1;   
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
